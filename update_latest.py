@@ -13,7 +13,7 @@ PROJECTS = {
     "PubMed Evidence Agent": "pubmed-evidence-agent",
     "Causal Inference Agent": "causal-analyst-agent",
 }
-SHOWN = 6
+SHOWN = 3
 
 
 def commits(repo):
