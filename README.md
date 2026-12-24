@@ -5,7 +5,7 @@
 
 ### 🔬 Research
 
-**[Do speed cameras make Chicago safer?](https://github.com/amruthakakumani/chicago-speed-cameras-causal-inference)** 1M+ crash records, with Saketh Donepudi. The answer depends on the study design. [Read the paper](https://github.com/amruthakakumani/chicago-speed-cameras-causal-inference/blob/main/paper/Chicago_Speed_Cameras_Research.pdf)
+**[Do speed cameras make Chicago safer?](https://github.com/amruthakakumani/chicago-speed-cameras-causal-inference)** 1M+ crash records. The answer depends on the study design. [Read the paper](https://github.com/amruthakakumani/chicago-speed-cameras-causal-inference/blob/main/paper/Chicago_Speed_Cameras_Research.pdf)
 
 ### 🚀 Building now
 
