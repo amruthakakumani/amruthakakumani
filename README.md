@@ -27,9 +27,9 @@
 ### ⚡ Latest commits
 
 <!-- latest:start -->
-- 2026-12-24 · **RAG from First Principles**: [Give the README a clearer title and say who it is for](https://github.com/amruthakakumani/data-science-to-rag-agents/commit/2c8b8969da81accb2716d8d48eae7602fd8ee8d8)
-- 2026-12-24 · **PubMed Evidence Agent**: [Give the README a clearer title and say who it is for](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/0a54a4ab77cdce3e9e865b79fc3ab18967693f77)
-- 2026-12-24 · **RAG from First Principles**: [Add steps 3 and 4 to the learning path](https://github.com/amruthakakumani/data-science-to-rag-agents/commit/9a0bb32fe42966f415807a8f9c31d1bd916dd31f)
+- 2026-12-25 · **PubMed Evidence Agent**: [Add an unpaired group comparison and check its calibration](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/900967393fb410304169dc77a900d3d7f6f8900a)
+- 2026-12-25 · **PubMed Evidence Agent**: [Group questions by form and length](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/c48851d9ac7a8c5491e1639a4688e455adf3a331)
+- 2026-12-25 · **PubMed Evidence Agent**: [Plan the retrieval error analysis before running it](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/321364545e5ed6bbadecfa3498adedfb3c8d7aaa)
 <!-- latest:end -->
 
 ### 📂 Earlier work
