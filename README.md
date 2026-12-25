@@ -13,7 +13,7 @@
 |:-:|---|---|
 | 🔍 | **[RAG from First Principles](https://github.com/amruthakakumani/data-science-to-rag-agents)** | Search accuracy from 88.4% to 93.3% with one change |
 | 🧬 | **[PubMed Evidence Agent](https://github.com/amruthakakumani/pubmed-evidence-agent)** | Simple search beat hybrid, 94.7% to 88.2% |
-| ⚖️ | **[Causal Inference Agent](https://github.com/amruthakakumani/causal-analyst-agent)** | Just started |
+| ⚖️ | **[Causal Inference Agent](https://github.com/amruthakakumani/causal-analyst-agent)** | Weighting got within about $200 of a real experiment; the naive answer had the wrong sign |
 
 <sub>Built in small daily steps with Claude as a coding partner.</sub>
 
