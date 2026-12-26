@@ -27,9 +27,9 @@
 ### ⚡ Latest commits
 
 <!-- latest:start -->
-- 2026-12-25 · **PubMed Evidence Agent**: [Add an unpaired group comparison and check its calibration](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/900967393fb410304169dc77a900d3d7f6f8900a)
-- 2026-12-25 · **PubMed Evidence Agent**: [Group questions by form and length](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/c48851d9ac7a8c5491e1639a4688e455adf3a331)
-- 2026-12-25 · **PubMed Evidence Agent**: [Plan the retrieval error analysis before running it](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/321364545e5ed6bbadecfa3498adedfb3c8d7aaa)
+- 2026-12-26 · **PubMed Evidence Agent**: [Report that short questions cause most search misses](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/9660745d1f6a2db9a9bad58674822b1a27de7774)
+- 2026-12-26 · **PubMed Evidence Agent**: [Check whether question form and length explain each other's gaps](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/74d6485a1b3699f846b445b3a7e5d4f5b0c40c1a)
+- 2026-12-26 · **PubMed Evidence Agent**: [Break recall down by question group and run the two planned tests](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/7a5e193b89c2ef1e014015633b2e9a311741db36)
 <!-- latest:end -->
 
 ### 📂 Earlier work
