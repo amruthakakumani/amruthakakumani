@@ -27,9 +27,9 @@
 ### ⚡ Latest commits
 
 <!-- latest:start -->
-- 2026-12-26 · **PubMed Evidence Agent**: [Report that short questions cause most search misses](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/9660745d1f6a2db9a9bad58674822b1a27de7774)
-- 2026-12-26 · **PubMed Evidence Agent**: [Check whether question form and length explain each other's gaps](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/74d6485a1b3699f846b445b3a7e5d4f5b0c40c1a)
-- 2026-12-26 · **PubMed Evidence Agent**: [Break recall down by question group and run the two planned tests](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/7a5e193b89c2ef1e014015633b2e9a311741db36)
+- 2026-12-27 · **PubMed Evidence Agent**: [Explain why search misses: the same thing under different names](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/2d26f462c6b3acc3b5adc3378a9c5a5cefd386bd)
+- 2026-12-27 · **PubMed Evidence Agent**: [Sort the 53 missed questions by cause](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/722ec112de907b7e4106198e8a4e46559a5639a0)
+- 2026-12-27 · **PubMed Evidence Agent**: [Measure how many question words each abstract contains](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/b8a15a826564575db60f78d3b9cd3d990948804a)
 <!-- latest:end -->
 
 ### 📂 Earlier work
