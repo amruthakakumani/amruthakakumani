@@ -27,9 +27,9 @@
 ### ⚡ Latest commits
 
 <!-- latest:start -->
-- 2026-12-27 · **PubMed Evidence Agent**: [Explain why search misses: the same thing under different names](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/2d26f462c6b3acc3b5adc3378a9c5a5cefd386bd)
-- 2026-12-27 · **PubMed Evidence Agent**: [Sort the 53 missed questions by cause](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/722ec112de907b7e4106198e8a4e46559a5639a0)
-- 2026-12-27 · **PubMed Evidence Agent**: [Measure how many question words each abstract contains](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/b8a15a826564575db60f78d3b9cd3d990948804a)
+- 2026-12-28 · **Causal Inference Agent**: [Report how the effect changes across five propensity models](https://github.com/amruthakakumani/causal-analyst-agent/commit/67e5dc4b304e0186dfbb3b14ec7a7c6a16abbeed)
+- 2026-12-28 · **Causal Inference Agent**: [Compare every model on effect, balance and effective people](https://github.com/amruthakakumani/causal-analyst-agent/commit/6d0934732b265ab211212b0daed1310a2c5d851e)
+- 2026-12-28 · **Causal Inference Agent**: [Resample every model on the same people, and fix a zero-spread check](https://github.com/amruthakakumani/causal-analyst-agent/commit/80a15820db9c96ea831122541e562e1ab1713d9f)
 <!-- latest:end -->
 
 ### 📂 Earlier work
