@@ -27,9 +27,9 @@
 ### ⚡ Latest commits
 
 <!-- latest:start -->
-- 2026-12-28 · **Causal Inference Agent**: [Report how the effect changes across five propensity models](https://github.com/amruthakakumani/causal-analyst-agent/commit/67e5dc4b304e0186dfbb3b14ec7a7c6a16abbeed)
-- 2026-12-28 · **Causal Inference Agent**: [Compare every model on effect, balance and effective people](https://github.com/amruthakakumani/causal-analyst-agent/commit/6d0934732b265ab211212b0daed1310a2c5d851e)
-- 2026-12-28 · **Causal Inference Agent**: [Resample every model on the same people, and fix a zero-spread check](https://github.com/amruthakakumani/causal-analyst-agent/commit/80a15820db9c96ea831122541e562e1ab1713d9f)
+- 2026-12-29 · **PubMed Evidence Agent**: [Rank abstracts without sorting them all, with identical results](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/9faede591803f75701d0e1143db118d014957aab)
+- 2026-12-29 · **PubMed Evidence Agent**: [Build nested collections from 1,000 to 62,238 abstracts](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/a13fee46abc5c9595c670a756be99264c041b13e)
+- 2026-12-29 · **PubMed Evidence Agent**: [Load 61,238 extra abstracts, checked and cleaned](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/698a395c9b004d38b7fba3acc34c62a9d59441e9)
 <!-- latest:end -->
 
 ### 📂 Earlier work
