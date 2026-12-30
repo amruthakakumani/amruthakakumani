@@ -27,9 +27,9 @@
 ### ⚡ Latest commits
 
 <!-- latest:start -->
-- 2026-12-29 · **PubMed Evidence Agent**: [Rank abstracts without sorting them all, with identical results](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/9faede591803f75701d0e1143db118d014957aab)
-- 2026-12-29 · **PubMed Evidence Agent**: [Build nested collections from 1,000 to 62,238 abstracts](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/a13fee46abc5c9595c670a756be99264c041b13e)
-- 2026-12-29 · **PubMed Evidence Agent**: [Load 61,238 extra abstracts, checked and cleaned](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/698a395c9b004d38b7fba3acc34c62a9d59441e9)
+- 2026-12-30 · **PubMed Evidence Agent**: [Report that BM25 holds up on 62,238 abstracts while the others collapse](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/78354f5cab78b3d5d2cdd6d4d77d0434994f3522)
+- 2026-12-30 · **PubMed Evidence Agent**: [Draw recall against collection size as a light and dark chart](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/cab988a41b1d66a6b40df206b25291f96cd9d0cf)
+- 2026-12-30 · **PubMed Evidence Agent**: [Write the scale analysis before seeing any results](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/cedee89125c8f23ca21d720f1a8f88384f073330)
 <!-- latest:end -->
 
 ### 📂 Earlier work
