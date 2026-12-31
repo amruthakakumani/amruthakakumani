@@ -27,9 +27,9 @@
 ### ⚡ Latest commits
 
 <!-- latest:start -->
-- 2026-12-30 · **PubMed Evidence Agent**: [Report that BM25 holds up on 62,238 abstracts while the others collapse](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/78354f5cab78b3d5d2cdd6d4d77d0434994f3522)
-- 2026-12-30 · **PubMed Evidence Agent**: [Draw recall against collection size as a light and dark chart](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/cab988a41b1d66a6b40df206b25291f96cd9d0cf)
-- 2026-12-30 · **PubMed Evidence Agent**: [Write the scale analysis before seeing any results](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/cedee89125c8f23ca21d720f1a8f88384f073330)
+- 2026-12-31 · **PubMed Evidence Agent**: [Report that most misses on the large collection are real](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/c26c668d94bb3e68d3e9642466d50f6c516d6bfb)
+- 2026-12-31 · **PubMed Evidence Agent**: [Build a blind grading sheet with hidden checks](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/c9eea6349fb69fa3e2974b075fdb812c38dd6f25)
+- 2026-12-31 · **PubMed Evidence Agent**: [Plan a blind check of whether the misses are really wrong](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/32f7de7802d21f6cb08dd0a9d9e7675d8d007677)
 <!-- latest:end -->
 
 ### 📂 Earlier work
