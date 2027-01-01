@@ -27,9 +27,9 @@
 ### ⚡ Latest commits
 
 <!-- latest:start -->
-- 2026-12-31 · **PubMed Evidence Agent**: [Report that most misses on the large collection are real](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/c26c668d94bb3e68d3e9642466d50f6c516d6bfb)
-- 2026-12-31 · **PubMed Evidence Agent**: [Build a blind grading sheet with hidden checks](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/c9eea6349fb69fa3e2974b075fdb812c38dd6f25)
-- 2026-12-31 · **PubMed Evidence Agent**: [Plan a blind check of whether the misses are really wrong](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/32f7de7802d21f6cb08dd0a9d9e7675d8d007677)
+- 2027-01-01 · **PubMed Evidence Agent**: [Explain the failed forecast: BM25 is crowded out, LSA gets worse](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/e369f53804495c184555953d0ff4896595a4873a)
+- 2027-01-01 · **PubMed Evidence Agent**: [Test the forecasts: the rank model loses to a straight line](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/7db169584d3cf79f0fd9d5cdff0d4dca63c898b2)
+- 2027-01-01 · **PubMed Evidence Agent**: [Build a rank model that forecasts recall at any collection size](https://github.com/amruthakakumani/pubmed-evidence-agent/commit/0a10bd13f2f443e59617e72925ed812580d1467b)
 <!-- latest:end -->
 
 ### 📂 Earlier work
